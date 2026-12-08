@@ -212,6 +212,7 @@ See the [live health table](LIVE.md) for stars, last push and license per projec
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Runs MCP servers in isolated containers and exposes them to clients through one gateway.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Pythonic framework for building MCP servers and clients.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Official MCP server exposing GitHub repositories, issues, and pull requests to AI clients.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - Official MIT MCP servers (self-hostable Docker/stdio + keyless hosted Streamable HTTP docs at `https://imbawallet.com/mcp/docs` and Ed25519 prepaid spend) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards.
 - [Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp) - MCP server and CLI for querying Korea's official statutes, precedents and administrative rules.
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) - Blender add-on and MCP server that lets LLM agents create and modify 3D scenes.
 - [mcp-context-forge](https://github.com/IBM/mcp-context-forge) - Gateway and registry that federates MCP and REST services with auth, rate limits, and an admin UI.
